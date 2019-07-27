@@ -1,0 +1,1 @@
+`BCGE.Stage()` is a constructor.
