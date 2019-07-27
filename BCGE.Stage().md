@@ -6,8 +6,8 @@ new BCGE.Stage({Parameters})
 ```
 
 ## Parameters
-* `width` - The canvas's width
-* `height` - The canvas's height
+* `width` - The canvas's width.
+* `height` - The canvas's height.
 * `color` - The canvas's background color, must be recognisable by CSS. 
 ### Example
 ```JS
