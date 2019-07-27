@@ -1,0 +1,1 @@
+`BCGE.Sprite()` is a constructor.
