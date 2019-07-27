@@ -1,0 +1,1 @@
+`BCGE.sprites()` is a Function. It returns an array containing all the 
