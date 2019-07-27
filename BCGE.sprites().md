@@ -1,1 +1,1 @@
-`BCGE.sprites()` is a Function. It returns an array containing all the 
+`BCGE.sprites()` is a Function. It returns an array containing all the [sprites](https://github.com/TheGLander/BadCanvasGameEngine/wiki/BCGE.Sprite()).
