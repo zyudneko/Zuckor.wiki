@@ -1,1 +1,1 @@
-`BCGE.Sprite()` is a constructor.
+`BCGE.Sprite()` is a constructor. Sprites are the main objects in BCGE. They have a position and can have images. It is required to [create a stage](https://github.com/TheGLander/BadCanvasGameEngine/wiki/BCGE.Stage()) first.
