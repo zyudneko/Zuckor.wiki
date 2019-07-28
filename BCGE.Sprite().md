@@ -1,5 +1,5 @@
 `BCGE.Sprite()` is a constructor. Sprites are the main objects in BCGE. They have a position and can have images. It is required to [create a stage](https://github.com/TheGLander/BadCanvasGameEngine/wiki/BCGE.Stage()) first.
-## Usage
+# Usage
 ```JS
 var sprite1 = new BCGE.Sprite([x, y, degree], image)
 ```
@@ -13,3 +13,13 @@ var sprite1 = new BCGE.Sprite([x, y, degree], image)
 ```JS
 var door = new BCGE.Sprite([10, 25, 0],"door.png")
 ```
+# Values
+### Not Functions
+* ``x`` - The sprite's X coordinate.
+* ``y`` - The sprite's Y coordinate.
+* ``id`` - The sprite's id, auto assigned.
+* ``image`` - The sprite's image(Name).
+* ``physics`` - The physic engine object, empty with physics off for the object.
+### Functions
+* ``delete`` - Deletes the Sprite.
+* ``togglePhysics`` - Turn on physics for the object.
