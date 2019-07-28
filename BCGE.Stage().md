@@ -14,4 +14,4 @@ All parameters are optional
 * `framerate` -  The rendering speed in Frames Per Seconds(``1000`` by default)
 ### Example
 ```JS
-new BCGE.Stage({width:500, height:500, color:"red",})
+new BCGE.Stage({width:500, height:500, color:"red", canvas:document.getElementById("canvasForGame"),framerate:60})
